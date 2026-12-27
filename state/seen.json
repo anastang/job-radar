@@ -157,7 +157,7 @@
 "ashby:classdojo": "W/\"job-board:dbc0b216aca013fd4aaf221816f2470ea78e340c5bc0cf0e10340ced61ee8f85\"",
 "ashby:clearco": "W/\"job-board:744e21c5c06152ff93a13ed3dfe16eac1c7500db6148aced4de6107f88540fb8\"",
 "ashby:clerk": "W/\"job-board:fab0f874d26131bb9886110f8d38b4e5c9358d66496a4a55d88c0f50ce1e229d\"",
-"ashby:clickhouse": "W/\"job-board:580ccd4621660d640dbaf9fab487b1f4d0d66292a70f96729517ca1f94d5abf4\"",
+"ashby:clickhouse": "W/\"job-board:fc66d1bdb16795a7c874e418650d6e70b912c41104bc245e07596b8212322c07\"",
 "ashby:clickup": "W/\"job-board:a3181b0820173e867e38baabbfd888a190173113662505012d87cf2611959442\"",
 "ashby:clipboard": "W/\"job-board:41192a878c22f09fc1724670b699de5253840ccfded9d7ab53bc9019387dc0a1\"",
 "ashby:cloaked": "W/\"job-board:2cb4500d5f7f6b1bcd6c31aac4d11540f842e8c081730b98469bd9da31718a81\"",
@@ -225,7 +225,7 @@
 "ashby:ekho": "W/\"job-board:148b0c1e6aa65aa16adbb1885a9acedf09952b146134383d777bc49337316216\"",
 "ashby:electricair": "W/\"job-board:31a6437193d08d28f8b5d87213a77dcd723d2400c11d0803cd63cad971632943\"",
 "ashby:elevenlabs": "W/\"job-board:d33abab7de6e28a9246b8031027125ade9c8f21ad9761e07b2601265874e82f8\"",
-"ashby:eliseai": "W/\"job-board:5b513812843b9c9a0fba1bc966691e93cb6907b9d8390e78970002e975374943\"",
+"ashby:eliseai": "W/\"job-board:4c320b5b76532f03c46fb1cc1236a37b4bde5a9d024581fb8a4d8480c0e585eb\"",
 "ashby:ello": "W/\"job-board:fb6f47185f59b46ce9ae7dc66d6eefe6f032f9474cb1616ef3959982427306b1\"",
 "ashby:eloquentai": "W/\"job-board:f94757ca3f0b5016b900002c9ac1f3c0cdb3332c3f93e5fdfe3c24f1a6409f20\"",
 "ashby:emerald-ai": "W/\"job-board:106e306aedf8e3850a9335e3b1cbcd5f7d30180d018ccb6974e9badf3993bf90\"",
@@ -463,7 +463,7 @@
 "ashby:onerobot": "W/\"job-board:27ad66c212b618a6dc07b89e676102258de851b956a753030bd52008ec7509ba\"",
 "ashby:oneschema": "W/\"job-board:27ade2b42cfe33f0a59519c2ac2e250794d8d8d082de98e98b235d993ae29a16\"",
 "ashby:onyx": "W/\"job-board:6147263b32c6e3df48e1b5e6058663b93ecc39cbaf7dd8d4bd761ef3088ad06a\"",
-"ashby:openai": "W/\"job-board:2d0c4e9d0e2bd7f8d628bfc57cca87096efaa182f4df42c7e60e841e9a0ad3bf\"",
+"ashby:openai": "W/\"job-board:8e8f2162c3b76c630c4edcd4f0da1510e8e253428165d05cd3c093eb5e8bb229\"",
 "ashby:openevidence": "W/\"job-board:b004f4dd100c09f3184c395fe581a5d0546218d0add4759eb757dbdf5decf085\"",
 "ashby:opengov": "W/\"job-board:b6a68c101465a2f34406dd2198f22f90e4e1c3aca5126b8af6f650fb34ea15db\"",
 "ashby:openrouter": "W/\"job-board:49e39412e9596a432ec4e231aecd873d1d5ec234afc31fab1d305e16f047c1fb\"",
@@ -553,7 +553,7 @@
 "ashby:river": "W/\"job-board:1d2a0dcd30714d5d2ee77ac29411c3f85a194cb0cb4bfdd25919adb2eaaaccb8\"",
 "ashby:rivet": "W/\"job-board:63fbb90709ac9691790a8e6d70d7a4329e33f3208225280d1da149f5fe028647\"",
 "ashby:roboflow": "W/\"job-board:f0a449f4fdd37b463f40787377e36448bad733460e13a1851da997f3f1dd1454\"",
-"ashby:rogo": "W/\"job-board:eeb6734cf1e7b632c9ffccb0cce2dab7b0111c62bde2e7d7963a18035ecdb6f0\"",
+"ashby:rogo": "W/\"job-board:4569471d5f22ebadd7d65232fefea179ba9c34f5058a8540d30e621a94c91634\"",
 "ashby:rohlik": "W/\"job-board:2224bd32b9297f34b0cdbee89f80f6f03a80f883ff6a9ec41c87cf9b4cfdc38f\"",
 "ashby:rollstack": "W/\"job-board:d18ffb78371dc332bbf9560c4bd6e7300080d96a7dcda4f3fec4168dd37b6f07\"",
 "ashby:runloop": "W/\"job-board:b57ffaa7d95aad53cbb3b83db8eefbc3d5b6ae508507ec147afb0f0268515f9e\"",
@@ -660,7 +660,7 @@
 "ashby:traba": "W/\"job-board:d8c9857299f99f6e19c20e10ccc5818d72bd57305373a56d5568d70bbfc4b428\"",
 "ashby:trainline": "W/\"job-board:ee99908ea92eff440e71de15659db41538b2c2126991adaadc82c9e1a707c469\"",
 "ashby:triomics": "W/\"job-board:b3875be81d0c0498158076d744ad27f9dbe686f55b205f7688715cf7b129704f\"",
-"ashby:trm-labs": "W/\"job-board:df8fb5d8193deb6d7b1a5bb2a3223e825840e5f953a11faff537f06631bb3e01\"",
+"ashby:trm-labs": "W/\"job-board:303cb84975aeadf57a2565ed07a93f040c4491bd441c72e3c896a2f96fe94382\"",
 "ashby:trucksmarter": "W/\"job-board:b159ca7a9dfae03830ff7611868e5295b4b23c4741bba08700ca4d2094f1e0e3\"",
 "ashby:truemed": "W/\"job-board:b32b15935aba608a4ba3a544da3feb1cff8fab71ff4ffa264bde5413101f039a\"",
 "ashby:truthsystems": "W/\"job-board:71455c6e312e7638c6c4618e3d538ee4f8718615e48487e0cb89eec75a132c15\"",
@@ -774,7 +774,7 @@
 "greenhouse:awardco": "W/\"25171731fb9864b577fa2262e9d78181\"",
 "greenhouse:axiom": "W/\"5d0bdaf4254974c532c319e43287c147\"",
 "greenhouse:axle": "W/\"8acf3d0acfc20cd58e8d2dd6803a6f23\"",
-"greenhouse:axon": "W/\"ac0bc5272c833bd52a92e312de59bb67\"",
+"greenhouse:axon": "W/\"80d8b5c977011b0aac858795b99fb73d\"",
 "greenhouse:azragames": "W/\"292260c17eb6a0d812f84b5b6fe63072\"",
 "greenhouse:b12": "W/\"630d0e5d04fd589830ca8f38778a504a\"",
 "greenhouse:backblaze": "W/\"3449c7d9ba25e1db1fec93999248b52c\"",
@@ -837,7 +837,7 @@
 "greenhouse:circleci": "W/\"0537ae6268340ecb6909fdf64ca56827\"",
 "greenhouse:clara": "W/\"001316093e3d9283c67e3ac4ac796699\"",
 "greenhouse:clickhouse": "W/\"8d18588ddec09ece13f543af992f6deb\"",
-"greenhouse:cloudflare": "W/\"ece3bb5f2e63ef6b60b2c9e6ca01b0ac\"",
+"greenhouse:cloudflare": "W/\"4d3caad89c8119875f4695c634fa02f9\"",
 "greenhouse:clutch": "W/\"75827d474c360609840c87db8c074379\"",
 "greenhouse:coactive": "W/\"5b417890b72bc8ac263d845a3e4cc3be\"",
 "greenhouse:coalition": "W/\"0820dbd7bf74ae4e09e16ca56ad284a0\"",
@@ -857,7 +857,7 @@
 "greenhouse:current": "W/\"4170d92b3dd3568ca697a4801558685f\"",
 "greenhouse:cutover": "W/\"77967463fadac7006a79aadbfb178065\"",
 "greenhouse:d2l": "W/\"8a4deffa17b2f9496b1521faf4606336\"",
-"greenhouse:databricks": "W/\"0ce5d2a67e17603bbb0903525edaa4cb\"",
+"greenhouse:databricks": "W/\"d27e61daab1025be914a576c5da31938\"",
 "greenhouse:datadog": "W/\"ce2219955e7d555f0cd49e2b9f1d1716\"",
 "greenhouse:daylight": "W/\"8441eeb0ba1921b4573b44e188cd1778\"",
 "greenhouse:deepmind": "W/\"b596c02e34fe41ae944b30f7ffde530f\"",
@@ -867,8 +867,8 @@
 "greenhouse:discord": "W/\"feade0101a99d1188cdead3963e55b7b\"",
 "greenhouse:disney": "W/\"502b5b6b6aa29b8858e5aeb2bc102103\"",
 "greenhouse:dispatch": "W/\"3c3601e11c95cf1f6446c69674e14907\"",
-"greenhouse:divergent": "W/\"0e808066318992304bcb2a6ce76944f1\"",
-"greenhouse:dollarshaveclub": "W/\"ab2c8ac886460131579335ed46e663ae\"",
+"greenhouse:divergent": "W/\"015e44430b946dc309bc8836d7015bee\"",
+"greenhouse:dollarshaveclub": "W/\"680a858155710ebc442f98038cfed183\"",
 "greenhouse:doordashusa": "W/\"ac85b197382ea5f3ae74d0e199c2a2a8\"",
 "greenhouse:dots": "W/\"f99d6135cb8e3c3fcb105d79d5e4cb1c\"",
 "greenhouse:doximity": "W/\"924b0738400437303ca42cb7ac07032f\"",
@@ -879,7 +879,7 @@
 "greenhouse:dynotherapeutics": "W/\"5baf29abf16b79e3604b2a370b94c8b4\"",
 "greenhouse:earli": "W/\"3b5738aa0c99b45767272fa3f573da01\"",
 "greenhouse:earnin": "W/\"2d919e13057706da7ef1dcb056213bb3\"",
-"greenhouse:elastic": "W/\"3e607286f435d016c74d06272efb0569\"",
+"greenhouse:elastic": "W/\"52dd2b76d4ef0ecafc53f6629390a509\"",
 "greenhouse:engine": "W/\"29d7dd13c5bde9bb8e597d1114ff8bc3\"",
 "greenhouse:epicgames": "W/\"9b88506e56cf128c74c015e19751d936\"",
 "greenhouse:erasca": "W/\"7ead8a85a8be16e26c420d3286e79a95\"",
@@ -941,7 +941,7 @@
 "greenhouse:instabase": "W/\"114b611d073ff2ca624faf3fbaa58945\"",
 "greenhouse:instacart": "W/\"619b98f43422d80954be07080a84b406\"",
 "greenhouse:instawork": "W/\"c2adc50116642a2eedb5fd18bfa83f25\"",
-"greenhouse:intercom": "W/\"3aed149575e46167f8bb7ed06d8cbf22\"",
+"greenhouse:intercom": "W/\"f1731768dc86111e0431c6cc4bb010ed\"",
 "greenhouse:jfrog": "W/\"77aa3a78ea12837f76841f4a3250b69e\"",
 "greenhouse:jumptrading": "W/\"ada77fa966e57db37085a49ae4e1af0b\"",
 "greenhouse:juno": "W/\"ded7b6691bae49f344b36cf19ac68ecc\"",
@@ -970,7 +970,7 @@
 "greenhouse:mantis": "W/\"6dd2d2191b0462e9af48fe576ab99995\"",
 "greenhouse:mark43": "W/\"7ba0c583b86ec06b51a771e415c3dff7\"",
 "greenhouse:marqeta": "W/\"ed65d8afd24e35fde289b3b039858d77\"",
-"greenhouse:marvelfusion": "W/\"0f2692fc178827e2090df3f413836c7a\"",
+"greenhouse:marvelfusion": "W/\"287266c0bb399ace39c49f5b00fc2cf9\"",
 "greenhouse:matik": "W/\"8b1e29103a33c25a5a25f3015461b004\"",
 "greenhouse:mazetherapeutics": "W/\"92a7d87314d9d5fc781a08f52d293e47\"",
 "greenhouse:medium": "W/\"09aefc0c2d96e9c065aab057f04eaa35\"",
@@ -1029,7 +1029,7 @@
 "greenhouse:physicsx": "W/\"961299f3d61b7a8900576517e05d760e\"",
 "greenhouse:pindropsecurity": "W/\"3291c20e683f7e06744f3363fb528572\"",
 "greenhouse:pinterest": "W/\"a0a384901b7057a9326a38da9b507914\"",
-"greenhouse:placerlabs": "W/\"4c9c7813f26cab71fbbfeffab41ce540\"",
+"greenhouse:placerlabs": "W/\"8dc2abd20f6dc9ba144c5796b9b34bf1\"",
 "greenhouse:planetscale": "W/\"3cddadef40c9cda1c86ba79e51273fd8\"",
 "greenhouse:podium81": "W/\"af299541fb34bbc7766204181a1bf6f6\"",
 "greenhouse:point72": "W/\"9d372a9c64babf42bb78cc007f3b79ac\"",
@@ -1048,7 +1048,7 @@
 "greenhouse:recall": "W/\"3b05d2c5e8c94f742fd5b1563b8440a5\"",
 "greenhouse:recidiviz": "W/\"9b418910edc78060e8fb276abab09359\"",
 "greenhouse:reddit": "W/\"7cb0e9748221afd7a69acc514b1d2f5c\"",
-"greenhouse:redwoodmaterials": "W/\"54e494ab67854b4a325e9ccf98d2005c\"",
+"greenhouse:redwoodmaterials": "W/\"4eaaae453867fed3bd86e60e2bb51511\"",
 "greenhouse:reflex": "W/\"09aefc0c2d96e9c065aab057f04eaa35\"",
 "greenhouse:relativity": "W/\"6897dc5116890046f34db089ca8b0325\"",
 "greenhouse:remote": "W/\"7485486fa43b23f106215f54b0484b70\"",
@@ -1064,7 +1064,7 @@
 "greenhouse:rockstargames": "W/\"472a24dfe8e0154bdad9c1a240522938\"",
 "greenhouse:roku": "W/\"f7831b70451ed1a3a14ce1092d7fc3a2\"",
 "greenhouse:salesloft": "W/\"9d8e9c5e8a911d0da8fb9ddb2a7abb15\"",
-"greenhouse:samsara": "W/\"792fca579b60f6e52fe8e0e3fbdcb771\"",
+"greenhouse:samsara": "W/\"599a69d5ec9d73b09c421e5ab6878aed\"",
 "greenhouse:scaleai": "W/\"ad58bf39f3acafd06421e10b6879fd70\"",
 "greenhouse:schonfeld": "W/\"c906937b82c5d0f8338cf9acd92a70a4\"",
 "greenhouse:scopely": "W/\"bde53a5a87b20164599cd79dd59dc6be\"",
@@ -1077,10 +1077,10 @@
 "greenhouse:solarwinds": "W/\"ed53b57a96d415e72c44fed0b9a72e36\"",
 "greenhouse:sonyinteractiveentertainmentglobal": "W/\"39542cb6588379318ca9db9ab51ee036\"",
 "greenhouse:sourcegraph91": "W/\"dd1e38c2264246e41697e159659032c1\"",
-"greenhouse:spacex": "W/\"14a68c22dbceef85a33a12a26dee6312\"",
+"greenhouse:spacex": "W/\"645c167c5c609a6518dd1c8ae127466e\"",
 "greenhouse:squarespace": "W/\"50e71c9f042f7c3b0ceff6eb5ee88acd\"",
 "greenhouse:starburst": "W/\"4d885d1c0c5254c3b2084904f54fce65\"",
-"greenhouse:stripe": "W/\"3603564ca82367cb8dd61c5394664cec\"",
+"greenhouse:stripe": "W/\"e0af7a147bc6352cff337fd8365e1484\"",
 "greenhouse:superapp": "W/\"b323a34073c36c7bde92802f81d52e75\"",
 "greenhouse:superset": "W/\"b31847d5a76d920da2e4555b29bd4b58\"",
 "greenhouse:swayable": "W/\"7da58607c12a936ac8d243c5cb2cc4cf\"",
@@ -1121,7 +1121,7 @@
 "greenhouse:webflow": "W/\"09aefc0c2d96e9c065aab057f04eaa35\"",
 "greenhouse:wingspan": "W/\"09aefc0c2d96e9c065aab057f04eaa35\"",
 "greenhouse:wise": "W/\"c7991724bb1e6423b4be73468b6d63df\"",
-"greenhouse:wizinc": "W/\"6e4def1e6bab69d7d6def567040f3598\"",
+"greenhouse:wizinc": "W/\"b42264b30306ca63877fc2eedb523f63\"",
 "greenhouse:wonderschool": "W/\"c6e41cc1fa0f8701d3d292b79ba4b500\"",
 "greenhouse:workboard": "W/\"d68a1dc0a82958565046793bf446902d\"",
 "greenhouse:worldlabs": "W/\"3d55d1477fc8658d6d8e497bb33ec62b\"",
@@ -1132,8 +1132,8 @@
 "greenhouse:zocdoc": "W/\"5a30f53ccbf16b4f775bcfcc00b05085\"",
 "greenhouse:zoo": "W/\"381e8a36b456946f6225a9c66bd64ec0\"",
 "greenhouse:zyngacareers": "W/\"ff29945ec9d20ef363115f1bfcb7fea6\"",
-"jobright:https://raw.githubusercontent.com/jobright-ai/2025-Data-Analysis-New-Grad/master/README.md": "W/\"ecd1b1bb2aea3c4296a331dd1d5bd6845b1e089dd1bce8618b2416a4280a7508\"",
-"jobright:https://raw.githubusercontent.com/jobright-ai/2025-Software-Engineer-New-Grad/master/README.md": "W/\"92e8ec300acad5804ae56d418f3bd97576abb8d7ef0fa33bbecc21af2f5c4902\"",
+"jobright:https://raw.githubusercontent.com/jobright-ai/2025-Data-Analysis-New-Grad/master/README.md": "W/\"4ae50ac1dca80e30bf9f79e49b318c2c90817bed9b22b03aa765638101eb8e9b\"",
+"jobright:https://raw.githubusercontent.com/jobright-ai/2025-Software-Engineer-New-Grad/master/README.md": "W/\"321b972481aee1f935d74895ddd3a97014ed2d3243e0507d84a79f90bd10a662\"",
 "lever:360learning": "W/\"7d042-h1MSceBG+3e909SRsj6OQj0A40I\"",
 "lever:agile-defense": "W/\"28d918-ZN3QPap8MpCdntzsLDxNlSqtTeY\"",
 "lever:airslate": "W/\"37ca6-iPsiPdWfSxpHecuIbjSzZdwsIto\"",
@@ -1162,7 +1162,7 @@
 "lever:boardintelligence": "W/\"2be12-E6hLm42QR7vlpdOZZGSppeJy3Ek\"",
 "lever:bounteous": "W/\"be917-UHvM50PRjYjKtxEtKooekcX2jrc\"",
 "lever:canarytechnologies": "W/\"2d68a-X2Jzf2bP09OpmhaH0/NGTq57Cg0\"",
-"lever:capital": "W/\"67bf0-0Cda51Mp9VWHO9u6H8dgwfc9ot0\"",
+"lever:capital": "W/\"65c9c-g56dhRgoA0o2Rzx8tKI0ZkLn+No\"",
 "lever:captivateiq": "W/\"2-l9Fw4VUO7kr8CvBlt4zaMCqXZ0w\"",
 "lever:career": "W/\"222-yAiEN2p5hMDEx2OiseqU2hwsNLk\"",
 "lever:caseware": "W/\"10bd3d-tC4RrRt4rXNL76DeBKjy2mfuTkw\"",
@@ -1243,7 +1243,7 @@
 "lever:yuno": "W/\"527d-EYNI5gsYQ3Nq3Kwd9KcNGbJam5M\"",
 "lever:zoox": "W/\"2d15ef-T/JB5Gv0oMHmpdc2iZryrY2Fkog\"",
 "lever:zushealth": "W/\"135cc-CBnKIatkOkWfytZXkNsUehnVaug\"",
-"simplify:listings": "W/\"ee5d226d2b9b9735d01c98129df87b6c61812839796258bbbcb59a0ceb21e759\""
+"simplify:listings": "W/\"b1ecbee24cdbbe7faba4c3c80bb3ae678425ca29c54ba4d8059635c9dc957ab7\""
 },
 "matches": {
 "0004dd161afe1226": {
@@ -3578,12 +3578,6 @@
 "notified_at": "2026-11-18T09:19:32.932971+00:00",
 "score": 89.0
 },
-"1be5b44c9518fa23": {
-"first_seen": "2026-09-28T16:04:46.273670+00:00",
-"notified": true,
-"notified_at": "2026-09-28T16:04:46.273677+00:00",
-"score": 57.3
-},
 "1bed66b093f2e156": {
 "first_seen": "2026-12-15T15:47:36.540252+00:00",
 "score": 40.3
@@ -4139,10 +4133,6 @@
 "notified": true,
 "notified_at": "2026-09-29T23:07:47.330875+00:00",
 "score": 67.0
-},
-"22f7db1166c3691b": {
-"first_seen": "2026-09-28T16:04:45.544127+00:00",
-"score": 44.6
 },
 "2302b26c49381138": {
 "first_seen": "2026-11-18T18:15:28.966092+00:00",
@@ -5742,12 +5732,6 @@
 "notified_at": "2026-10-24T00:47:05.243102+00:00",
 "score": 75.1
 },
-"38498dbd96de792a": {
-"first_seen": "2026-09-28T16:04:46.273611+00:00",
-"notified": true,
-"notified_at": "2026-09-28T16:04:46.273616+00:00",
-"score": 62.9
-},
 "384bf8585a6881eb": {
 "first_seen": "2026-12-02T08:04:15.602323+00:00",
 "notified": true,
@@ -5845,12 +5829,6 @@
 "notified": true,
 "notified_at": "2026-12-11T16:58:33.797210+00:00",
 "score": 85.0
-},
-"394ae24b042ca284": {
-"first_seen": "2026-09-28T16:04:46.273653+00:00",
-"notified": true,
-"notified_at": "2026-09-28T16:04:46.273662+00:00",
-"score": 60.2
 },
 "394ee53e285e1a9b": {
 "first_seen": "2026-11-30T21:44:14.419021+00:00",
@@ -8969,12 +8947,6 @@
 "notified": true,
 "notified_at": "2026-11-06T11:31:33.996644+00:00",
 "score": 62.6
-},
-"5f731accd32b7d7c": {
-"first_seen": "2026-09-28T16:04:46.273711+00:00",
-"notified": true,
-"notified_at": "2026-09-28T16:04:46.273719+00:00",
-"score": 61.1
 },
 "5f7620fe4f9c7b37": {
 "first_seen": "2026-12-11T16:58:33.797197+00:00",
@@ -14146,12 +14118,6 @@
 "notified_at": "2026-10-19T14:24:08.583022+00:00",
 "score": 72.1
 },
-"a090fc80824d50f9": {
-"first_seen": "2026-09-28T16:04:46.273589+00:00",
-"notified": true,
-"notified_at": "2026-09-28T16:04:46.273605+00:00",
-"score": 50.0
-},
 "a0ae213454789bf1": {
 "first_seen": "2026-10-26T23:45:01.297529+00:00",
 "notified": true,
@@ -19268,12 +19234,6 @@
 "notified_at": "2026-11-17T11:09:14.175684+00:00",
 "score": 64.4
 },
-"e19b3d1ddd421771": {
-"first_seen": "2026-09-28T16:04:46.273632+00:00",
-"notified": true,
-"notified_at": "2026-09-28T16:04:46.273645+00:00",
-"score": 81.2
-},
 "e19e3efacba8a9a7": {
 "first_seen": "2026-11-20T20:49:37.299359+00:00",
 "notified": true,
@@ -20118,12 +20078,6 @@
 "notified_at": "2026-09-29T23:07:47.330950+00:00",
 "score": 72.7
 },
-"ebc34cdf20f43bd7": {
-"first_seen": "2026-09-28T16:04:46.273683+00:00",
-"notified": true,
-"notified_at": "2026-09-28T16:04:46.273690+00:00",
-"score": 60.5
-},
 "ebcb90f0c5d83b23": {
 "first_seen": "2026-11-10T00:11:47.610327+00:00",
 "notified": true,
@@ -20844,12 +20798,6 @@
 "notified_at": "2026-10-21T18:03:11.711265+00:00",
 "score": 50.9
 },
-"f740b8e49d34cb97": {
-"first_seen": "2026-09-28T16:04:46.273726+00:00",
-"notified": true,
-"notified_at": "2026-09-28T16:04:46.273734+00:00",
-"score": 63.2
-},
 "f74db20871399392": {
 "first_seen": "2026-12-12T08:39:53.504192+00:00",
 "score": 43.4
@@ -20931,12 +20879,6 @@
 "notified": true,
 "notified_at": "2026-12-17T00:24:31.195809+00:00",
 "score": 64.1
-},
-"f81988cc1fb4e34c": {
-"first_seen": "2026-09-28T16:04:46.273696+00:00",
-"notified": true,
-"notified_at": "2026-09-28T16:04:46.273704+00:00",
-"score": 48.2
 },
 "f823cd6ff8dc5434": {
 "first_seen": "2026-11-18T01:52:25.126919+00:00",
@@ -21527,19 +21469,13 @@
 "notified": true,
 "notified_at": "2026-10-31T08:58:59.633916+00:00",
 "score": 73.6
-},
-"fff34e596f1bc366": {
-"first_seen": "2026-09-28T16:04:46.273621+00:00",
-"notified": true,
-"notified_at": "2026-09-28T16:04:46.273625+00:00",
-"score": 48.7
 }
 },
 "meta": {
 "bootstrapped_at": "2026-08-16T09:42:23.450845+00:00",
-"last_run": "2026-12-27T14:55:18.124339+00:00",
-"last_simplify": "2026-12-27T14:55:18.124339+00:00",
-"last_tier2": "2026-12-27T14:55:18.124339+00:00"
+"last_run": "2026-12-27T19:24:27.059424+00:00",
+"last_simplify": "2026-12-27T19:24:27.059424+00:00",
+"last_tier2": "2026-12-27T19:24:27.059424+00:00"
 },
 "seen": {
 "0000721eac5493c5": "2026-12-11",
@@ -26607,6 +26543,7 @@
 "090d7a964f10a1b4": "2026-12-17",
 "090d80df4ddcd32b": "2026-11-06",
 "090dae7b4fd66cbd": "2026-09-29",
+"090e7a517d0a9182": "2026-12-27",
 "090f2128739bdc11": "2026-11-08",
 "091034780296e4c4": "2026-10-01",
 "091045790f6a1fea": "2026-12-02",
@@ -36433,6 +36370,7 @@
 "1a97db45690727f3": "2026-12-22",
 "1a98d1f637f90835": "2026-12-07",
 "1a9a4f96ce029709": "2026-11-08",
+"1a9a92146a74dd3d": "2026-12-27",
 "1a9c8fd1ceddf6b3": "2026-11-24",
 "1a9c9f60eb78b2c0": "2026-11-23",
 "1a9cac8819e93e0d": "2026-11-16",
@@ -36611,6 +36549,7 @@
 "1aee610bdfdb5f9f": "2026-11-18",
 "1aefb0a4102d2518": "2026-12-04",
 "1aefc53777f36bca": "2026-10-14",
+"1af05ce6ec85a034": "2026-12-27",
 "1af084e09da6f6d2": "2026-10-29",
 "1af1118780339cc9": "2026-11-26",
 "1af140b841f36a8d": "2026-11-25",
@@ -46998,6 +46937,7 @@
 "2dd7046535dff450": "2026-12-11",
 "2dd7a00a8a1c5f7d": "2026-12-11",
 "2dd907d487940113": "2026-10-07",
+"2dd93916428e8f19": "2026-12-27",
 "2dd97bcaa9caed28": "2026-12-24",
 "2dd9b732eeac78fd": "2026-11-16",
 "2dd9e6723166fb49": "2026-12-23",
@@ -56981,6 +56921,7 @@
 "3fb5e8b7341bf2e1": "2026-12-23",
 "3fb74c379ff4208f": "2026-10-25",
 "3fb83888c84caae1": "2026-10-14",
+"3fb8b9f578656ebd": "2026-12-27",
 "3fb90fff281eb925": "2026-12-10",
 "3fbababfcafeaebb": "2026-11-23",
 "3fbac0aa6826d662": "2026-11-17",
@@ -60999,6 +60940,7 @@
 "470a0b51f97e3fa5": "2026-11-08",
 "470a73e719ccec8f": "2026-10-08",
 "470a9aa8030b1b46": "2026-12-16",
+"470b56b32a992efb": "2026-12-27",
 "470b907f47acb88d": "2026-11-17",
 "470bd882e2482382": "2026-12-07",
 "470c2882d1338480": "2026-11-02",
@@ -78477,6 +78419,7 @@
 "66f03d4e52726e79": "2026-11-16",
 "66f0c5604d4c462b": "2026-12-14",
 "66f1087a2fee89d0": "2026-12-07",
+"66f201ec5444a953": "2026-12-27",
 "66f257fc72efc34c": "2026-11-20",
 "66f29d1d87aa7974": "2026-11-26",
 "66f2ea88ecffb4a6": "2026-10-07",
@@ -89656,6 +89599,7 @@
 "7b4ddd68a3e0cd6e": "2026-10-24",
 "7b4e811064f6ae72": "2026-11-28",
 "7b4eea73e18f23cf": "2026-11-13",
+"7b520eeec1dbae99": "2026-12-27",
 "7b525238a7a68c0d": "2026-11-18",
 "7b52a971ac76b908": "2026-09-29",
 "7b52d9626cbba9dd": "2026-11-14",
@@ -93505,6 +93449,7 @@
 "8246cf7b011ead78": "2026-12-22",
 "82474dc96ddb4e25": "2026-12-21",
 "824786d41e3dbfd6": "2026-12-07",
+"8247adfdc3ef9a1a": "2026-12-27",
 "82480a1f979470df": "2026-11-12",
 "82484a5da96d47d2": "2026-11-08",
 "8248555ea37fee56": "2026-10-20",
@@ -93780,6 +93725,7 @@
 "82c60f47b28162e1": "2026-11-08",
 "82c6fbe17078ae05": "2026-11-08",
 "82c745eb59615a03": "2026-11-20",
+"82c76402e5038213": "2026-12-27",
 "82c77f68742fb43b": "2026-10-24",
 "82c84408f97ae880": "2026-11-19",
 "82c999c6001668ca": "2026-12-15",
@@ -94119,6 +94065,7 @@
 "835d5f229752837e": "2026-10-22",
 "835d9183c1f07bd5": "2026-10-20",
 "835e123ea525050a": "2026-11-08",
+"835e53abcc9b870d": "2026-12-27",
 "835f1c987fe017d5": "2026-11-05",
 "835f55e2fe153210": "2026-12-20",
 "835fce6d0705280c": "2026-12-04",
@@ -96544,6 +96491,7 @@
 "87bd9c72103bd9cf": "2026-10-08",
 "87be29005e24d0cd": "2026-11-10",
 "87be449e670dea56": "2026-11-23",
+"87be7a38e533d988": "2026-12-27",
 "87beb321c979ea3d": "2026-12-21",
 "87bf1e68b308e7bb": "2026-11-16",
 "87bf4c31e50fa1b9": "2026-10-23",
@@ -98777,6 +98725,7 @@
 "8bc9731efe8aeea4": "2026-11-20",
 "8bc99458683a4381": "2026-11-11",
 "8bca8c2f0790d7e4": "2026-10-09",
+"8bca965bb80ecc8c": "2026-12-27",
 "8bca9fe14f1d6b41": "2026-10-06",
 "8bcb028e31728057": "2026-11-08",
 "8bcbc9869eeec83d": "2026-12-16",
@@ -99677,6 +99626,7 @@
 "8d5b82b9cd634eb8": "2026-11-17",
 "8d5bb112c9fbf01c": "2026-11-30",
 "8d5c98883694763c": "2026-10-01",
+"8d5d1fe0e7dbcfa4": "2026-12-27",
 "8d5db4678bc3ede1": "2026-12-22",
 "8d5ded7623cc7f48": "2026-12-04",
 "8d5e75abfa54cf51": "2026-11-08",
@@ -109265,6 +109215,7 @@
 "9ebe073afc2bfa8e": "2026-11-13",
 "9ebe5884d9dcc999": "2026-11-08",
 "9ebe95a535f3510f": "2026-12-20",
+"9ebfc1c44a5ac590": "2026-12-27",
 "9ec008e23421ceb6": "2026-12-23",
 "9ec10e3dce946acd": "2026-12-14",
 "9ec1161432a0e68f": "2026-12-10",
@@ -114335,6 +114286,7 @@
 "a7ede976c1f93767": "2026-11-08",
 "a7edfbf634a2a1d7": "2026-11-18",
 "a7ee984f4153b508": "2026-11-10",
+"a7ee9b1116f4d4d9": "2026-12-27",
 "a7eee71fa47a3df7": "2026-12-02",
 "a7ef206decdfcd75": "2026-12-23",
 "a7ef2136d541baec": "2026-11-08",
@@ -114635,6 +114587,7 @@
 "a87ef5e642d52eef": "2026-11-23",
 "a87f6dd361be77f8": "2026-10-01",
 "a87f9f0ce8659c2b": "2026-09-30",
+"a87ffa20aa2ef5af": "2026-12-27",
 "a87ffe85b70c4594": "2026-10-10",
 "a8809f5cc7fca868": "2026-12-11",
 "a880a88e37f99921": "2026-12-11",
@@ -116895,6 +116848,7 @@
 "ac8024c9f9a3e35c": "2026-10-26",
 "ac802d7b120bf058": "2026-11-08",
 "ac8063361544c1d6": "2026-12-04",
+"ac80a102f687a696": "2026-12-27",
 "ac80e7eb7a618efe": "2026-11-08",
 "ac8167daca9ae91b": "2026-11-10",
 "ac82329e79cebc12": "2026-11-03",
@@ -118240,6 +118194,7 @@
 "aeef77ecd96bd243": "2026-11-08",
 "aeefcae54d7d355a": "2026-11-18",
 "aeefdc5d6f2924e2": "2026-11-30",
+"aef035c69ef0c3df": "2026-12-27",
 "aef0943af4327990": "2026-11-08",
 "aef107da3f046517": "2026-12-22",
 "aef16c19553ebf4f": "2026-12-03",
@@ -119291,6 +119246,7 @@
 "b0cd4e3e47fcec4f": "2026-11-08",
 "b0cd8e8c430490b7": "2026-11-17",
 "b0cdf631845c3c72": "2026-11-03",
+"b0cf1bac716488dd": "2026-12-27",
 "b0cf753545011d88": "2026-09-30",
 "b0cf90d682186f6e": "2026-11-18",
 "b0d1d16b08a26a27": "2026-10-19",
@@ -123414,6 +123370,7 @@
 "b842ea0760f6d316": "2026-12-04",
 "b8436fd1dcfd2cbf": "2026-12-16",
 "b8449eed2f0504d6": "2026-11-08",
+"b844ccac828ffd0b": "2026-12-27",
 "b844fe954c9b18af": "2026-11-17",
 "b846534660db4092": "2026-09-29",
 "b84698c8f1d77cd3": "2026-12-09",
@@ -129672,6 +129629,7 @@
 "c3794a32e704e71a": "2026-11-10",
 "c3798a1ff180d2a1": "2026-12-11",
 "c37a73e411b88e52": "2026-12-02",
+"c37add706358eba5": "2026-12-27",
 "c37b4313d7437a50": "2026-12-01",
 "c37b8a6024550f0b": "2026-09-29",
 "c37b9c0bc825ab86": "2026-11-23",
@@ -130840,6 +130798,7 @@
 "c595956de0fe3363": "2026-12-24",
 "c595c624db25b91a": "2026-10-30",
 "c5960f02e520e372": "2026-12-04",
+"c596c36e435220d0": "2026-12-27",
 "c59821cbc7c60a45": "2026-12-04",
 "c5983e8b2ca4fd3e": "2026-11-17",
 "c598cf33d3cc5f49": "2026-12-20",
@@ -134174,6 +134133,7 @@
 "cb877ccfbb833863": "2026-12-04",
 "cb884b4761de544e": "2026-11-16",
 "cb8918be2ff415ce": "2026-12-08",
+"cb896a520b79f59f": "2026-12-27",
 "cb8977745fd532a8": "2026-11-14",
 "cb89d65a525ef244": "2026-12-22",
 "cb8a0196997b0d87": "2026-11-17",
@@ -134516,6 +134476,7 @@
 "cc18ed19c20d985c": "2026-10-21",
 "cc192a9d05b7fdc1": "2026-11-11",
 "cc1a2da4fd61ae30": "2026-11-19",
+"cc1b560eaf063ce2": "2026-12-27",
 "cc1c0fc9c88cd4f3": "2026-12-19",
 "cc1c2c4bd5568536": "2026-11-08",
 "cc1c6a0a1d9b8d3c": "2026-11-08",
@@ -138528,6 +138489,7 @@
 "d33c4ba880691ec2": "2026-12-18",
 "d33d10a74896f928": "2026-12-21",
 "d33d548d8b93cef0": "2026-10-27",
+"d33fab42741af666": "2026-12-27",
 "d3402d34f31973b3": "2026-12-11",
 "d340be4bf2412d2d": "2026-11-04",
 "d340e44a5c0b2fab": "2026-11-11",
@@ -140548,6 +140510,7 @@
 "d7072251b8324795": "2026-11-08",
 "d7078bf35d638fff": "2026-11-08",
 "d7088928200bdc4a": "2026-11-08",
+"d708b4c770ae006d": "2026-12-27",
 "d709a3858cdcd901": "2026-11-08",
 "d70a434a895345aa": "2026-12-04",
 "d70a740457b6045f": "2026-11-16",
@@ -144436,6 +144399,7 @@
 "de06142ca681537b": "2026-11-19",
 "de06a522375f4a4e": "2026-10-14",
 "de0743a60d785bf5": "2026-12-08",
+"de0810e18268b385": "2026-12-27",
 "de0819d2a7852b10": "2026-10-29",
 "de0863924614c212": "2026-11-20",
 "de088fbe0b499699": "2026-11-14",
@@ -152715,6 +152679,7 @@
 "ed10c37177ceca65": "2026-10-22",
 "ed1171086e1caa48": "2026-11-21",
 "ed118cf12b89908a": "2026-11-24",
+"ed11ad5e1cdf1a50": "2026-12-27",
 "ed12278ddd872d95": "2026-12-15",
 "ed13c75d2893953b": "2026-11-27",
 "ed155f828e69f92c": "2026-12-10",
@@ -157994,6 +157959,7 @@
 "f6bd30a66b0762b9": "2026-12-03",
 "f6bdb00e546987ea": "2026-11-14",
 "f6be015bd6b0266e": "2026-10-14",
+"f6be55d0a8942d5f": "2026-12-27",
 "f6be6cae6e8368ee": "2026-11-08",
 "f6bf474c75bba307": "2026-12-17",
 "f6bf9bfc94fc4b75": "2026-12-03",
@@ -160131,6 +160097,7 @@
 "faa2b8441d7d98e8": "2026-12-05",
 "faa2dfc828b2e18a": "2026-12-04",
 "faa3765a56ef6583": "2026-11-08",
+"faa3c54880d5e322": "2026-12-27",
 "faa460ba797afa7c": "2026-11-17",
 "faa4c56fa3fbf55e": "2026-11-18",
 "faa5611c2bf071b4": "2026-10-09",
@@ -160309,6 +160276,7 @@
 "faf33b20dcfcd509": "2026-11-17",
 "faf39ff197217b5e": "2026-11-08",
 "faf3c8b8fd86ebd7": "2026-12-11",
+"faf3cbc70b79b05c": "2026-12-27",
 "faf42bb57822df5d": "2026-12-17",
 "faf4749640aabb0c": "2026-11-11",
 "faf4b791e494e2ab": "2026-12-21",
@@ -163207,6 +163175,6 @@
 "ffffda6a0874851f": "2026-11-18",
 "fffffd38f31b7656": "2026-12-10"
 },
-"updated_at": "2026-12-27T14:55:18.209640+00:00",
+"updated_at": "2026-12-27T19:24:27.145299+00:00",
 "version": 2
 }
